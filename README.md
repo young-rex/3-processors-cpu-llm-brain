@@ -1,4 +1,4 @@
-# Notes on Agentic AI
+# 3 Processors: CPU, LLM, Brain
 
 My thoughts on agentic AI and what it does to enterprise work. Written as I went — notes, not a finished framework.
 
